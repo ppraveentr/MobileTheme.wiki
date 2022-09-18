@@ -14,13 +14,13 @@ public init(light: T, dark: T? = nil)
 
 ## Properties
 
-### `dark`
+### `light`
 
 ``` swift
 public var light: T, dark: T?
 ```
 
-### `light`
+### `dark`
 
 ``` swift
 public var light: T, dark: T?
