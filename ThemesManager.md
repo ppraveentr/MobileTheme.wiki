@@ -26,7 +26,7 @@ public static let shared
 
 ### `loadThemeModel(_:)`
 
-Call this function to generate `ColorSchemaValue:​ ThemeModel`,
+Call this function to generate `ColorSchemeValue:​ ThemeModel`,
 For `light` and `dark` style from Data dictionary ofType`ThemeDic`
 
 ``` swift
@@ -35,4 +35,4 @@ public func loadThemeModel(_ jsonData: Data) throws
 
 #### Parameters
 
-  - jsonData: `ColorSchemaValue<Data>` of json  for `light` and `dark` style
+  - jsonData: `ColorSchemeValue<Data>` of json  for `light` and `dark` style

@@ -2,8 +2,9 @@
 
   - [ThemesManager](./ThemesManager)
   - [ColorModifierStyle](./ColorModifierStyle)
-  - [ColorSchemaValue](./ColorSchemaValue)
+  - [ColorSchemeValue](./ColorSchemeValue)
   - [ColorModifier](./ColorModifier)
+  - [ColorSchemeModeModifier](./ColorSchemeModeModifier)
   - [FontModifier](./FontModifier)
   - [ThemeModel](./ThemeModel)
   - [ThemeModifier](./ThemeModifier):

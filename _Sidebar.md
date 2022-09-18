@@ -3,7 +3,8 @@
 
   - [ColorModifier](./ColorModifier)
   - [ColorModifierStyle](./ColorModifierStyle)
-  - [ColorSchemaValue](./ColorSchemaValue)
+  - [ColorSchemeModeModifier](./ColorSchemeModeModifier)
+  - [ColorSchemeValue](./ColorSchemeValue)
   - [FontModifier](./FontModifier)
   - [ThemeModel](./ThemeModel)
   - [ThemeModifier](./ThemeModifier)

@@ -13,7 +13,7 @@ public struct FontModifier: ViewModifier
 ### `init(themeValue:)`
 
 ``` swift
-public init(themeValue: ColorSchemaValue<Font>?) 
+public init(themeValue: ColorSchemeValue<Font>?) 
 ```
 
 ## Methods

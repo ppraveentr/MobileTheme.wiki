@@ -12,7 +12,7 @@ func setThemeColor(_ color: ColorModifierStyle) -> some View
 
 #### Parameters
 
-  - name: Configured `ColorModifierStyle` with `ColorSchemaValue` color
+  - name: Configured `ColorModifierStyle` with `ColorSchemeValue` color
 
 #### Returns
 
@@ -20,10 +20,10 @@ Modified `View` that incorporates modifier.
 
 ### `setThemeFont(_:)`
 
-Call this function to set the Color's based on `ColorSchemaValue`
+Call this function to set the Color's based on `ColorSchemeValue`
 
 ``` swift
-func setThemeFont(_ font: ColorSchemaValue<Font>?) -> some View 
+func setThemeFont(_ font: ColorSchemeValue<Font>?) -> some View 
 ```
 
 #### Parameters
