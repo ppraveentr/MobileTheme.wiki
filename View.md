@@ -2,22 +2,6 @@
 
 ## Methods
 
-### `setThemeColor(_:)`
-
-Call this function to set the Color's based on `ColorModifierStyle` enum
-
-``` swift
-func setThemeColor(_ color: ColorModifierStyle) -> some View 
-```
-
-#### Parameters
-
-  - name: Configured `ColorModifierStyle` with `ColorSchemeValue` color
-
-#### Returns
-
-Modified `View` that incorporates modifier.
-
 ### `setThemeFont(_:)`
 
 Call this function to set the Color's based on `ColorSchemeValue`
@@ -33,6 +17,22 @@ func setThemeFont(_ font: ColorSchemeValue<Font>?) -> some View
 #### Returns
 
 Modified `View` that incorporates the view modifier.
+
+### `setThemeColor(_:)`
+
+Call this function to set the Color's based on `ColorModifierStyle` enum
+
+``` swift
+func setThemeColor(_ color: ColorModifierStyle) -> some View 
+```
+
+#### Parameters
+
+  - name: Configured `ColorModifierStyle` with `ColorSchemeValue` color
+
+#### Returns
+
+Modified `View` that incorporates modifier.
 
 ### `setThemeStyle(_:)`
 

@@ -1,5 +1,5 @@
 # ThemeModel
 
 ``` swift
-public struct ThemeModel 
+public class ThemeModel 
 ```
