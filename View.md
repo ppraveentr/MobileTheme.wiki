@@ -2,17 +2,18 @@
 
 ## Methods
 
-### `setThemeFont(_:)`
+### `setThemeStyle(_:)`
 
-Call this function to set the Color's based on `ColorSchemeValue`
+Call this function to set the style for the elements by using the current body
+of the caller that will have the modifier applied to it.
 
 ``` swift
-func setThemeFont(_ font: ColorSchemeValue<Font>?) -> some View 
+func setThemeStyle(_ name: String) -> some View 
 ```
 
 #### Parameters
 
-  - name: Configured `ligh` and `dark` mode value for `Font`
+  - name: StyleName for the element
 
 #### Returns
 
@@ -34,18 +35,17 @@ func setThemeColor(_ color: ColorModifierStyle) -> some View
 
 Modified `View` that incorporates modifier.
 
-### `setThemeStyle(_:)`
+### `setThemeFont(_:)`
 
-Call this function to set the style for the elements by using the current body
-of the caller that will have the modifier applied to it.
+Call this function to set the Color's based on `ColorSchemeValue`
 
 ``` swift
-func setThemeStyle(_ name: String) -> some View 
+func setThemeFont(_ font: ColorSchemeValue<Font>?) -> some View 
 ```
 
 #### Parameters
 
-  - name: StyleName for the element
+  - name: Configured `ligh` and `dark` mode value for `Font`
 
 #### Returns
 
