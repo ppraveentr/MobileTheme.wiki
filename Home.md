@@ -5,7 +5,7 @@
   - [ColorModifierStyle](./ColorModifierStyle)
   - [ColorSchemeValue](./ColorSchemeValue)
   - [ColorModifier](./ColorModifier)
-  - [ColorSchemeModeModifier](./ColorSchemeModeModifier)
+  - [ColorSchemeModifier](./ColorSchemeModifier)
   - [FontModifier](./FontModifier)
   - [ThemeModifier](./ThemeModifier):
     A modifier that you apply to a view or another view modifier, producing a
@@ -15,4 +15,5 @@
 
   - [Color](./Color)
   - [Data](./Data)
+  - [Font](./Font)
   - [View](./View)

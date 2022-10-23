@@ -6,21 +6,21 @@ public struct ColorSchemeValue<T>
 
 ## Initializers
 
-### `init(light:dark:)`
+### `init(_:dark:)`
 
 ``` swift
-public init(light: T, dark: T? = nil) 
+public init(_ light: T, dark: T? = nil) 
 ```
 
 ## Properties
 
-### `light`
+### `dark`
 
 ``` swift
 public var light: T, dark: T?
 ```
 
-### `dark`
+### `light`
 
 ``` swift
 public var light: T, dark: T?

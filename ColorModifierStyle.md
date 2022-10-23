@@ -6,8 +6,8 @@ public enum ColorModifierStyle
 
 ## Enumeration Cases
 
-### `foregroundColor`
+### `foreground`
 
 ``` swift
-case foregroundColor(color: ColorSchemeValue<Color>?)
+case foreground(color: ColorSchemeValue<Color>?)
 ```

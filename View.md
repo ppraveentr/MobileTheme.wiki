@@ -2,13 +2,13 @@
 
 ## Methods
 
-### `setThemeStyle(_:)`
+### `style(_:)`
 
 Call this function to set the style for the elements by using the current body
 of the caller that will have the modifier applied to it.
 
 ``` swift
-func setThemeStyle(_ name: String) -> some View 
+func style(_ name: String) -> some View 
 ```
 
 #### Parameters
@@ -19,12 +19,12 @@ func setThemeStyle(_ name: String) -> some View
 
 Modified `View` that incorporates the view modifier.
 
-### `setThemeColor(_:)`
+### `theme(_:)`
 
 Call this function to set the Color's based on `ColorModifierStyle` enum
 
 ``` swift
-func setThemeColor(_ color: ColorModifierStyle) -> some View 
+func theme(_ color: ColorModifierStyle) -> some View 
 ```
 
 #### Parameters
@@ -35,12 +35,12 @@ func setThemeColor(_ color: ColorModifierStyle) -> some View
 
 Modified `View` that incorporates modifier.
 
-### `setThemeFont(_:)`
+### `theme(_:)`
 
 Call this function to set the Color's based on `ColorSchemeValue`
 
 ``` swift
-func setThemeFont(_ font: ColorSchemeValue<Font>?) -> some View 
+func theme(_ font: ColorSchemeValue<Font>?) -> some View 
 ```
 
 #### Parameters

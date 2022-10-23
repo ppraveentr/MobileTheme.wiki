@@ -30,7 +30,7 @@ Call this function to generate `ColorSchemeValue:​ ThemeModel`,
 For `light` and `dark` style from Data dictionary ofType`ThemeDic`
 
 ``` swift
-public func loadThemeModel(_ jsonData: Data) throws 
+public static func loadThemeModel(_ jsonData: Data) throws 
 ```
 
 #### Parameters

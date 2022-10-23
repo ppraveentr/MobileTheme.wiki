@@ -24,7 +24,7 @@ Instead, you can then apply the theme style to any view, similar to this:
 
 ``` 
 Text("Downtown Bus")
-    .setThemeStyle("styleName")
+    .style("styleName")
 ```
 
 This shows the Text View: "Downtown Bus", using custom a modifier, renders the
