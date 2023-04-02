@@ -28,7 +28,7 @@ Text("Downtown Bus")
 ```
 
 This shows the Text View: "Downtown Bus", using custom a modifier, renders the
-text in blue text with "Titlte" font.
+text in blue text with "Title" font.
 
 ## Inheritance
 
